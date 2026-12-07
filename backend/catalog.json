@@ -1,0 +1,816 @@
+[
+  {
+    "id": "about",
+    "type": "AboutPage",
+    "category": "Giới thiệu",
+    "title": "Tổng quan FPT IS",
+    "path": "/about",
+    "icon": "globe",
+    "tag": "Doanh nghiệp",
+    "summary": "FPT IS cung cấp các sản phẩm công nghệ, dịch vụ tích hợp hệ thống và giải pháp chuyển đổi số.",
+    "body": "FPT IS được thành lập năm 1994, hoạt động trong nhiều lĩnh vực như khu vực công, tài chính, doanh nghiệp, y tế, giáo dục và sản xuất. Đây là nội dung tóm tắt từ website công khai của FPT IS.",
+    "keywords": "fpt is fpt information system giới thiệu công ty tổng quan company overview fpt overview thành lập about",
+    "aliases": [
+      "fpt is",
+      "fpt information system",
+      "giới thiệu công ty",
+      "tổng quan",
+      "company overview",
+      "fpt overview",
+      "thành lập",
+      "about"
+    ],
+    "source": "https://fpt-is.com/en/about-us/",
+    "features": [
+      "Chuyển đổi số cho tổ chức và doanh nghiệp",
+      "Các sản phẩm, nền tảng và dịch vụ công nghệ",
+      "Năng lực triển khai theo từng ngành"
+    ],
+    "related": [
+      "erp",
+      "automation",
+      "government"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "erp",
+    "type": "Service",
+    "category": "Giải pháp",
+    "title": "ERP – Quản trị nguồn lực doanh nghiệp",
+    "path": "/solutions/erp",
+    "icon": "layers",
+    "tag": "Enterprise",
+    "summary": "Hệ thống quản trị tập trung giúp chuẩn hóa và kết nối hoạt động doanh nghiệp.",
+    "body": "FPT IS cung cấp giải pháp ERP cho các tổ chức với nhu cầu quản trị tổng thể, gồm tư vấn và triển khai các hệ thống ERP. Danh mục có các dự án SAP.",
+    "keywords": "erp sap s/4hana quản trị doanh nghiệp nguồn lực tài chính kế toán kho enterprise resource planning",
+    "aliases": [
+      "erp",
+      "sap",
+      "s/4hana",
+      "quản trị doanh nghiệp",
+      "nguồn lực",
+      "tài chính kế toán kho",
+      "enterprise resource planning"
+    ],
+    "source": "https://fpt-is.com/erp/",
+    "features": [
+      "Tích hợp dữ liệu giữa các bộ phận",
+      "Chuẩn hóa nghiệp vụ và quản trị",
+      "Hỗ trợ triển khai ERP theo nhu cầu"
+    ],
+    "related": [
+      "case-bibica",
+      "invoice",
+      "spro"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "automation",
+    "type": "Service",
+    "category": "Giải pháp",
+    "title": "akaBot – Tự động hóa thông minh",
+    "path": "/solutions/automation",
+    "icon": "spark",
+    "tag": "RPA & AI",
+    "summary": "Tự động hóa nghiệp vụ bằng robot phần mềm kết hợp AI và công nghệ xử lý tài liệu.",
+    "body": "akaBot cung cấp các lựa chọn tự động hóa: triển khai tại doanh nghiệp, chuyển đổi nền tảng và dịch vụ SaaS cho nghiệp vụ tài chính kế toán và back-office.",
+    "keywords": "akabot rpa robot tự động hóa automation giảm nhập liệu công việc lặp lại tự động xử lý tài liệu",
+    "aliases": [
+      "akabot",
+      "rpa",
+      "robot",
+      "tự động hóa",
+      "automation",
+      "giảm nhập liệu",
+      "công việc lặp lại",
+      "tự động xử lý tài liệu",
+      "automate",
+      "repetitive tasks",
+      "process automation"
+    ],
+    "source": "https://fpt-is.com/rpa/",
+    "features": [
+      "RPA và intelligent automation",
+      "Phương án on-premise và SaaS",
+      "Tự động hóa nghiệp vụ back-office"
+    ],
+    "related": [
+      "fda",
+      "spro",
+      "invoice"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "invoice",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "FPT.eInvoice – Hóa đơn điện tử",
+    "path": "/products/e-invoice",
+    "icon": "receipt",
+    "tag": "Tài chính – kế toán",
+    "summary": "Giải pháp phát hành, gửi, lưu trữ và quản lý hóa đơn điện tử.",
+    "body": "FPT.eInvoice có lựa chọn onCloud và onPrem. Nền tảng hỗ trợ mẫu hóa đơn, tra cứu dữ liệu và tích hợp với phần mềm kế toán, ERP hoặc CRM. Thông tin này mô tả tính năng công bố, không phải tư vấn thuế.",
+    "keywords": "fpt.einvoice einvoice hóa đơn điện tử xuất hóa đơn phát hành hóa đơn invoice hóa đơn bán hàng kế toán",
+    "aliases": [
+      "fpt.einvoice",
+      "einvoice",
+      "hóa đơn điện tử",
+      "xuất hóa đơn",
+      "phát hành hóa đơn",
+      "invoice",
+      "hóa đơn bán hàng",
+      "kế toán",
+      "electronic invoicing",
+      "issue invoices"
+    ],
+    "source": "https://fpt-is.com/fpt-einvoice/",
+    "features": [
+      "Phát hành và quản lý hóa đơn",
+      "Triển khai onCloud hoặc onPrem",
+      "Kết nối ERP, CRM và kế toán"
+    ],
+    "related": [
+      "fda",
+      "contract",
+      "esign"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "fda",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "FPT Digital Accounting (FDA)",
+    "path": "/products/digital-accounting",
+    "icon": "receipt",
+    "tag": "Kế toán đầu vào",
+    "summary": "Tự động hóa tiếp nhận và xử lý hóa đơn mua hàng.",
+    "body": "FDA hỗ trợ trích xuất dữ liệu hóa đơn, xác định nhà cung cấp và kiểm tra tính hợp lệ để giảm khối lượng thao tác kế toán đầu vào.",
+    "keywords": "fda digital accounting hóa đơn đầu vào hóa đơn mua hàng trích xuất hóa đơn ocr đọc hóa đơn đối soát kiểm tra hóa đơn",
+    "aliases": [
+      "fda",
+      "digital accounting",
+      "hóa đơn đầu vào",
+      "hóa đơn mua hàng",
+      "trích xuất hóa đơn",
+      "ocr",
+      "đọc hóa đơn",
+      "đối soát",
+      "kiểm tra hóa đơn",
+      "invoice processing",
+      "accounts payable",
+      "incoming invoice",
+      "invoice extraction"
+    ],
+    "source": "https://fpt-is.com/fda/",
+    "features": [
+      "Trích xuất thông tin hóa đơn",
+      "Kiểm tra thông tin và nhà cung cấp",
+      "Quản lý hóa đơn đầu vào"
+    ],
+    "related": [
+      "invoice",
+      "automation",
+      "erp"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "hrm",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "FPT.iHRP – Quản trị nhân sự",
+    "path": "/solutions/hrm",
+    "icon": "people",
+    "tag": "Human resources",
+    "summary": "Hệ thống quản trị nhân sự và tiền lương cho doanh nghiệp.",
+    "body": "FPT.iHRP bao phủ nhiều nghiệp vụ nhân sự, trong đó có tuyển dụng, hồ sơ, chấm công, tính lương, đào tạo, đánh giá và bảo hiểm. Tính năng sản phẩm không phải chính sách nhân sự nội bộ của FPT IS.",
+    "keywords": "ihrp fpt.ihrp hrm hcm quản lý nhân sự chấm công tính lương tiền lương hồ sơ nhân viên human resources",
+    "aliases": [
+      "ihrp",
+      "fpt.ihrp",
+      "hrm",
+      "hcm",
+      "quản lý nhân sự",
+      "chấm công",
+      "tính lương",
+      "tiền lương",
+      "hồ sơ nhân viên",
+      "human resources",
+      "payroll",
+      "attendance",
+      "hr management"
+    ],
+    "source": "https://fpt-is.com/ihrp/",
+    "features": [
+      "Quản lý hồ sơ và chấm công",
+      "Lương, bảo hiểm và tuyển dụng",
+      "Đào tạo, đánh giá và báo cáo"
+    ],
+    "related": [
+      "case-gelex",
+      "spro",
+      "contract"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "contract",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "FPT.eContract & FPT.CeCA",
+    "path": "/products/e-contract",
+    "icon": "file",
+    "tag": "Văn phòng số",
+    "summary": "Số hóa ký kết tài liệu và hợp đồng giữa các bên.",
+    "body": "FPT.eContract hỗ trợ quy trình giao kết điện tử đơn phương, song phương và đa phương. FPT.CeCA là dịch vụ chứng thực hợp đồng điện tử được giới thiệu cùng nền tảng.",
+    "keywords": "econtract fpt.econtract ceca hợp đồng điện tử ký hợp đồng hợp đồng từ xa electronic contract giấy tờ",
+    "aliases": [
+      "econtract",
+      "fpt.econtract",
+      "ceca",
+      "hợp đồng điện tử",
+      "ký hợp đồng",
+      "hợp đồng từ xa",
+      "electronic contract",
+      "giấy tờ"
+    ],
+    "source": "https://fpt-is.com/econtract-ceca/",
+    "features": [
+      "Quản lý luồng ký kết",
+      "Hợp đồng với nhiều bên",
+      "Chứng thực hợp đồng qua FPT.CeCA"
+    ],
+    "related": [
+      "esign",
+      "spro",
+      "invoice"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "esign",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "FPT.eSign – Chữ ký số từ xa",
+    "path": "/products/e-sign",
+    "icon": "file",
+    "tag": "Giao dịch số",
+    "summary": "Dịch vụ ký số từ xa hỗ trợ nghiệp vụ điện tử.",
+    "body": "FPT.eSign được FPT IS giới thiệu là giải pháp chữ ký số từ xa, thuộc nhóm sản phẩm giao dịch điện tử. Tra cứu điều kiện kỹ thuật, chứng thư và gói dịch vụ tại nguồn chính thức.",
+    "keywords": "esign fpt.esign chữ ký số ký số từ xa digital signature remote signing",
+    "aliases": [
+      "esign",
+      "fpt.esign",
+      "chữ ký số",
+      "ký số từ xa",
+      "digital signature",
+      "remote signing"
+    ],
+    "source": "https://fpt-is.com/fpt-esign/",
+    "features": [
+      "Hỗ trợ ký số từ xa",
+      "Ứng dụng trong giao dịch điện tử"
+    ],
+    "related": [
+      "contract",
+      "invoice"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "spro",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "FPT SPro – Số hóa quy trình",
+    "path": "/products/spro",
+    "icon": "layers",
+    "tag": "Digital workflow",
+    "summary": "Quản lý quy trình, giao việc và văn bản trên một nền tảng.",
+    "body": "FPT SPro tập trung công việc và các luồng xử lý nghiệp vụ, hướng tới môi trường văn phòng không giấy. Có thể dùng để thiết kế quy trình và tự động phân công công việc.",
+    "keywords": "spro fpt spro workflow phê duyệt giao việc số hóa quy trình quy trình nội bộ văn bản",
+    "aliases": [
+      "spro",
+      "fpt spro",
+      "workflow",
+      "phê duyệt",
+      "giao việc",
+      "số hóa quy trình",
+      "quy trình nội bộ",
+      "văn bản"
+    ],
+    "source": "https://fpt-is.com/spro/",
+    "features": [
+      "Chuẩn hóa quy trình",
+      "Giao và theo dõi công việc",
+      "Quản lý văn bản"
+    ],
+    "related": [
+      "automation",
+      "contract",
+      "hrm"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "identity",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "FPT.IDCheck – Xác thực định danh",
+    "path": "/products/ekyc",
+    "icon": "shield",
+    "tag": "Digital identity",
+    "summary": "Giải pháp xác thực thông tin căn cước gắn chip và hỗ trợ chống giả mạo.",
+    "body": "FPT.IDCheck sử dụng nền tảng xác thực CCCD gắn chip kết hợp công nghệ chống giả mạo bằng AI. Demo chỉ giới thiệu sản phẩm, không yêu cầu tải căn cước hay ảnh khuôn mặt.",
+    "keywords": "idcheck fpt.idcheck ekyc định danh điện tử xác thực căn cước cccd chống giả mạo onboarding identity verification",
+    "aliases": [
+      "idcheck",
+      "fpt.idcheck",
+      "ekyc",
+      "định danh điện tử",
+      "xác thực căn cước",
+      "cccd",
+      "chống giả mạo",
+      "onboarding",
+      "identity verification"
+    ],
+    "source": "https://fpt-is.com/id-check/",
+    "features": [
+      "Xác thực căn cước gắn chip",
+      "Hỗ trợ quy trình định danh số",
+      "Chống giả mạo"
+    ],
+    "related": [
+      "banking",
+      "security"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "security",
+    "type": "Service",
+    "category": "Giải pháp",
+    "title": "FPT.EagleEye MDR",
+    "path": "/solutions/security",
+    "icon": "shield",
+    "tag": "Cyber security",
+    "summary": "Giải pháp giám sát, phát hiện và ứng phó với mối đe dọa an ninh mạng.",
+    "body": "FPT IS có nhóm giải pháp FPT.EagleEye cho hoạt động bảo mật, bao gồm dịch vụ MDR, mSOC và malBOT. Tham khảo trang MDR để biết phạm vi dịch vụ cụ thể.",
+    "keywords": "eagleeye mdr msoc malbot bảo mật an ninh mạng cyber security phát hiện tấn công",
+    "aliases": [
+      "eagleeye",
+      "mdr",
+      "msoc",
+      "malbot",
+      "bảo mật",
+      "an ninh mạng",
+      "cyber security",
+      "phát hiện tấn công"
+    ],
+    "source": "https://fpt-is.com/eagleeye-mdr/",
+    "features": [
+      "Giám sát an ninh",
+      "Phát hiện và phản ứng với sự cố"
+    ],
+    "related": [
+      "identity",
+      "cloud"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "cloud",
+    "type": "Service",
+    "category": "Giải pháp",
+    "title": "Hạ tầng số & Cloud",
+    "path": "/solutions/cloud",
+    "icon": "cloud",
+    "tag": "Digital infrastructure",
+    "summary": "Hạ tầng công nghệ phục vụ hiện đại hóa và vận hành các hệ thống số.",
+    "body": "Các giải pháp hạ tầng số nằm trong danh mục dịch vụ công nghệ của FPT IS cho khu vực công và doanh nghiệp, kết hợp với nhóm trung tâm dữ liệu và dịch vụ quản trị CNTT.",
+    "keywords": "cloud hạ tầng số máy chủ data center điện toán đám mây server infrastructure",
+    "aliases": [
+      "cloud",
+      "hạ tầng số",
+      "máy chủ",
+      "data center",
+      "điện toán đám mây",
+      "server",
+      "infrastructure"
+    ],
+    "source": "https://fpt-is.com/",
+    "features": [
+      "Hạ tầng số cho tổ chức",
+      "Trung tâm dữ liệu và vận hành hệ thống"
+    ],
+    "related": [
+      "erp",
+      "security",
+      "data-ai"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "data-ai",
+    "type": "Service",
+    "category": "Giải pháp",
+    "title": "Data & AI",
+    "path": "/solutions/data-ai",
+    "icon": "spark",
+    "tag": "Dữ liệu & AI",
+    "summary": "Các giải pháp khai thác dữ liệu phục vụ quản trị và chuyển đổi thông minh.",
+    "body": "FPT IS có danh mục giải pháp Data & AI và nền tảng quản lý dữ liệu dPlat, phục vụ chuyển đổi số của tổ chức.",
+    "keywords": "data ai dplat phân tích dữ liệu trí tuệ nhân tạo big data quản trị dữ liệu data analytics ai",
+    "aliases": [
+      "data ai",
+      "dplat",
+      "phân tích dữ liệu",
+      "trí tuệ nhân tạo",
+      "big data",
+      "quản trị dữ liệu",
+      "data analytics",
+      "ai"
+    ],
+    "source": "https://fpt-is.com/du-lieu-so/",
+    "features": [
+      "Nền tảng dữ liệu và AI",
+      "Khai thác dữ liệu cho hoạt động quản trị"
+    ],
+    "related": [
+      "automation",
+      "cloud"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "green",
+    "type": "SoftwareApplication",
+    "category": "Sản phẩm",
+    "title": "VertZéro – Kiểm kê khí nhà kính",
+    "path": "/products/vertzero",
+    "icon": "globe",
+    "tag": "Green transformation",
+    "summary": "Nền tảng thu thập dữ liệu và lập báo cáo phát thải.",
+    "body": "VertZéro số hóa việc tổng hợp dữ liệu môi trường, tính toán và quản lý lượng phát thải, hỗ trợ theo dõi mục tiêu giảm phát thải. Yêu cầu tuân thủ cụ thể cần kiểm tra với chuyên gia.",
+    "keywords": "vertzero vertzéro carbon esg net zero phát thải khí nhà kính chuyển đổi xanh báo cáo môi trường",
+    "aliases": [
+      "vertzero",
+      "vertzéro",
+      "carbon",
+      "esg",
+      "net zero",
+      "phát thải",
+      "khí nhà kính",
+      "chuyển đổi xanh",
+      "báo cáo môi trường"
+    ],
+    "source": "https://fpt-is.com/kiem-ke-khi-nha-kinh/",
+    "features": [
+      "Tập hợp dữ liệu môi trường",
+      "Quản lý kiểm kê phát thải",
+      "Hỗ trợ tạo báo cáo và theo dõi mục tiêu"
+    ],
+    "related": [
+      "case-mb"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "government",
+    "type": "Service",
+    "category": "Lĩnh vực",
+    "title": "Chính phủ số",
+    "path": "/solutions/government",
+    "icon": "building",
+    "tag": "Public sector",
+    "summary": "Công nghệ phục vụ cải thiện điều hành và cung cấp dịch vụ công.",
+    "body": "FPT IS cung cấp các nhóm giải pháp cho khu vực nhà nước, gồm chính phủ số, đô thị thông minh, dữ liệu, hạ tầng và bảo mật.",
+    "keywords": "chính phủ chính phủ số dịch vụ công đô thị thông minh nhà nước digital government public sector",
+    "aliases": [
+      "chính phủ",
+      "chính phủ số",
+      "dịch vụ công",
+      "đô thị thông minh",
+      "nhà nước",
+      "digital government",
+      "public sector"
+    ],
+    "source": "https://fpt-is.com/chinh-phu-so-2/",
+    "features": [
+      "Nền tảng chính phủ số",
+      "Dữ liệu và hạ tầng",
+      "Công nghệ phục vụ khu vực công"
+    ],
+    "related": [
+      "cloud",
+      "data-ai",
+      "identity"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "banking",
+    "type": "Service",
+    "category": "Lĩnh vực",
+    "title": "Tài chính – Ngân hàng – Bảo hiểm",
+    "path": "/industries/bfsi",
+    "icon": "building",
+    "tag": "BFSI",
+    "summary": "Nhóm giải pháp công nghệ cho tổ chức tài chính.",
+    "body": "FPT IS đồng hành với các tổ chức tài chính trong chuyển đổi công nghệ. Danh mục có giải pháp định danh, bảo mật, quản trị vận hành và tự động hóa.",
+    "keywords": "bfsi ngân hàng tài chính ngân hàng bảo hiểm banking insurance financial services",
+    "aliases": [
+      "bfsi",
+      "ngân hàng",
+      "tài chính ngân hàng",
+      "bảo hiểm",
+      "banking",
+      "insurance",
+      "financial services"
+    ],
+    "source": "https://fpt-is.com/nh-tc-ck-bh/",
+    "features": [
+      "Giao dịch và định danh số",
+      "An toàn thông tin",
+      "Tự động hóa vận hành"
+    ],
+    "related": [
+      "identity",
+      "security",
+      "case-gelex"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "manufacturing",
+    "type": "Service",
+    "category": "Lĩnh vực",
+    "title": "Sản xuất",
+    "path": "/industries/manufacturing",
+    "icon": "layers",
+    "tag": "Manufacturing",
+    "summary": "Giải pháp số hóa hoạt động và quản trị doanh nghiệp sản xuất.",
+    "body": "Danh mục FPT IS cho sản xuất gồm ERP và các hệ thống nghiệp vụ hỗ trợ quản trị nhân lực, mua sắm và điều hành quy trình.",
+    "keywords": "sản xuất nhà máy manufacturing factory quản trị kho chuỗi cung ứng",
+    "aliases": [
+      "sản xuất",
+      "nhà máy",
+      "manufacturing",
+      "factory",
+      "quản trị kho",
+      "chuỗi cung ứng"
+    ],
+    "source": "https://fpt-is.com/san-xuat/",
+    "features": [
+      "Quản trị nguồn lực",
+      "Số hóa nghiệp vụ",
+      "Tối ưu quy trình sản xuất"
+    ],
+    "related": [
+      "erp",
+      "hrm",
+      "case-bibica",
+      "green"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "case-bibica",
+    "type": "Article",
+    "category": "Câu chuyện khách hàng",
+    "title": "Bibica – Khởi động SAP S/4HANA Private Cloud",
+    "path": "/insights/bibica",
+    "icon": "file",
+    "tag": "ERP · Case study",
+    "summary": "Bibica và FPT khởi động dự án ERP sử dụng SAP S/4HANA Private Cloud.",
+    "body": "FPT IS công bố dự án hợp tác với Bibica nhằm nâng cao năng lực quản trị. Đây là thông tin khởi động dự án, không phải xác nhận dự án đã hoàn thành hay cam kết hiệu quả.",
+    "keywords": "bibica case study success story khách hàng câu chuyện thành công sap erp private cloud",
+    "aliases": [
+      "bibica",
+      "case study",
+      "success story",
+      "khách hàng",
+      "câu chuyện thành công",
+      "sap",
+      "erp",
+      "private cloud"
+    ],
+    "source": "https://fpt-is.com/bibica-hop-tac-cung-fpt-trien-khai-du-an-sap-s-4hana-private-cloud-huong-den-nang-cao-nang-luc-quan-tri/",
+    "features": [
+      "Doanh nghiệp: Bibica",
+      "Giải pháp: SAP S/4HANA Private Cloud",
+      "Trạng thái được công bố: khởi động dự án"
+    ],
+    "related": [
+      "erp",
+      "manufacturing",
+      "cloud"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "case-gelex",
+    "type": "Article",
+    "category": "Câu chuyện khách hàng",
+    "title": "GELEX – Triển khai FPT.iHRP",
+    "path": "/insights/gelex",
+    "icon": "file",
+    "tag": "HRM · Case study",
+    "summary": "FPT và GELEX hoàn tất nghiệm thu hệ thống quản lý nhân sự và tiền lương.",
+    "body": "Theo công bố của FPT IS, các bên hoàn tất nghiệm thu dự án FPT.iHRP trên quy mô tập đoàn. Nội dung triển khai gồm thông tin nhân sự, chấm công và dịch vụ nhân sự trên web, thiết bị di động.",
+    "keywords": "gelex geic case study câu chuyện thành công khách hàng ihrp nhân sự chấm công",
+    "aliases": [
+      "gelex",
+      "geic",
+      "case study",
+      "câu chuyện thành công",
+      "khách hàng",
+      "ihrp",
+      "nhân sự",
+      "chấm công"
+    ],
+    "source": "https://fpt-is.com/fpt-nghiem-thu-thanh-cong-du-an-fpt-ihrp-quy-mo-toan-tap-doan-gelex/",
+    "features": [
+      "Doanh nghiệp: GELEX",
+      "Giải pháp: FPT.iHRP",
+      "Trạng thái được công bố: nghiệm thu"
+    ],
+    "related": [
+      "hrm",
+      "spro"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "case-mb",
+    "type": "Article",
+    "category": "Câu chuyện khách hàng",
+    "title": "MB – Kiểm kê khí nhà kính với VertZéro",
+    "path": "/insights/mb-vertzero",
+    "icon": "file",
+    "tag": "ESG · Case study",
+    "summary": "MB nhận chứng thư ISO 14064-1 cho báo cáo kiểm kê sử dụng dữ liệu từ VertZéro.",
+    "body": "Theo bài công bố của FPT IS, báo cáo phát thải của MB được xây dựng bằng dữ liệu do nền tảng VertZéro thu thập, quản lý và xuất. Đây là trường hợp ứng dụng công nghệ vào quản trị môi trường.",
+    "keywords": "mb bank mb vertzero esg kiểm kê case study khách hàng câu chuyện thành công",
+    "aliases": [
+      "mb bank",
+      "mb",
+      "vertzero",
+      "esg",
+      "kiểm kê",
+      "case study",
+      "khách hàng",
+      "câu chuyện thành công"
+    ],
+    "source": "https://fpt-is.com/mb-bank-nhan-chung-thu-iso-14064-1-cho-bao-cao-kiem-ke-khi-nha-kinh-xay-dung-tren-nen-tang-vertzero-cua-fpt/",
+    "features": [
+      "Doanh nghiệp: MB",
+      "Giải pháp: VertZéro",
+      "Kết quả được công bố: chứng thư báo cáo"
+    ],
+    "related": [
+      "green",
+      "banking"
+    ],
+    "kind": "public-source"
+  },
+  {
+    "id": "careers",
+    "type": "WebPage",
+    "category": "Giới thiệu",
+    "title": "Cơ hội nghề nghiệp tại FPT IS",
+    "path": "/careers",
+    "icon": "briefcase",
+    "tag": "Career",
+    "summary": "Trang tuyển dụng chính thức giới thiệu cơ hội phát triển nghề nghiệp.",
+    "body": "Để xem các vị trí hiện tại hoặc nộp hồ sơ, sử dụng trang nguồn chính thức. Demo không tạo thông tin việc làm giả hoặc thu thập hồ sơ cá nhân.",
+    "keywords": "tuyển dụng việc làm thực tập intern careers jobs sinh viên",
+    "aliases": [
+      "tuyển dụng",
+      "việc làm",
+      "thực tập",
+      "intern",
+      "careers",
+      "jobs",
+      "sinh viên"
+    ],
+    "source": "https://fpt-is.com/co-hoi-nghe-nghiep/",
+    "features": [
+      "Truy cập nguồn tuyển dụng chính thức"
+    ],
+    "related": [],
+    "kind": "public-source"
+  },
+  {
+    "id": "official-contact",
+    "type": "ContactPage",
+    "category": "Liên hệ",
+    "title": "Kênh liên hệ FPT IS",
+    "path": "/official-contact",
+    "icon": "mail",
+    "tag": "Thông tin công khai",
+    "summary": "Trang liên hệ chính thức của FPT IS công bố các văn phòng và kênh liên hệ.",
+    "body": "Số điện thoại liên hệ công khai tại website: +84 24 7300 7373. Xem trang nguồn để kiểm tra thông tin và lựa chọn đơn vị phù hợp.",
+    "keywords": "hotline điện thoại công ty địa chỉ công ty liên hệ fpt is contact information contact details",
+    "aliases": [
+      "hotline",
+      "điện thoại công ty",
+      "địa chỉ công ty",
+      "liên hệ fpt is",
+      "contact information",
+      "contact details"
+    ],
+    "source": "https://fpt-is.com/lien-he/",
+    "features": [
+      "Xem kênh liên hệ chính thức"
+    ],
+    "related": [],
+    "kind": "public-source"
+  },
+  {
+    "id": "contact",
+    "type": "ContactPage",
+    "category": "Biểu mẫu demo",
+    "title": "Đăng ký tư vấn giải pháp",
+    "path": "/contact",
+    "icon": "mail",
+    "tag": "Mô phỏng hành động",
+    "summary": "Tạo yêu cầu tư vấn theo giải pháp đã chọn trong phiên demo.",
+    "body": "Biểu mẫu mô phỏng giá trị chuyển đổi từ ý định khách hàng sang một yêu cầu tư vấn có ngữ cảnh. Không hỏi thông tin cá nhân, không gửi tới FPT IS.",
+    "keywords": "đăng ký tư vấn mở biểu mẫu tư vấn form tư vấn contact form consultation đặt lịch tư vấn nhận tư vấn yêu cầu báo giá",
+    "aliases": [
+      "đăng ký tư vấn",
+      "mở biểu mẫu tư vấn",
+      "form tư vấn",
+      "contact form",
+      "consultation",
+      "đặt lịch tư vấn",
+      "nhận tư vấn",
+      "yêu cầu báo giá"
+    ],
+    "source": null,
+    "features": [
+      "Chọn sản phẩm/giải pháp",
+      "Chọn quy mô giả định và nhu cầu",
+      "Tạo mã phiếu mô phỏng"
+    ],
+    "related": [],
+    "kind": "demo-workflow"
+  },
+  {
+    "id": "partner",
+    "type": "ContactPage",
+    "category": "Biểu mẫu demo",
+    "title": "Đề xuất hợp tác",
+    "path": "/partner",
+    "icon": "people",
+    "tag": "Mô phỏng hành động",
+    "summary": "Mô phỏng luồng tìm hiểu cơ hội hợp tác về công nghệ.",
+    "body": "Chọn nhóm giải pháp quan tâm và nhu cầu hợp tác giả định. Demo không tạo lời mời hay gửi yêu cầu tới công ty thật.",
+    "keywords": "hợp tác đối tác partner partnership biểu mẫu hợp tác",
+    "aliases": [
+      "hợp tác",
+      "đối tác",
+      "partner",
+      "partnership",
+      "biểu mẫu hợp tác"
+    ],
+    "source": null,
+    "features": [
+      "Chọn lĩnh vực hợp tác",
+      "Tạo phiếu demo"
+    ],
+    "related": [],
+    "kind": "demo-workflow"
+  },
+  {
+    "id": "support",
+    "type": "ContactPage",
+    "category": "Biểu mẫu demo",
+    "title": "Yêu cầu hỗ trợ kỹ thuật",
+    "path": "/support",
+    "icon": "help",
+    "tag": "Mô phỏng hành động",
+    "summary": "Mở phiếu mô phỏng để trình bày nhu cầu hỗ trợ một sản phẩm.",
+    "body": "Không nhập thông tin tài khoản, mã người dùng, dữ liệu khách hàng hoặc hệ thống thật. Phiếu chỉ tồn tại trong phiên demo.",
+    "keywords": "hỗ trợ kỹ thuật ticket support form helpdesk báo lỗi lỗi ứng dụng",
+    "aliases": [
+      "hỗ trợ kỹ thuật",
+      "ticket",
+      "support form",
+      "helpdesk",
+      "báo lỗi",
+      "lỗi ứng dụng"
+    ],
+    "source": null,
+    "features": [
+      "Chọn nhóm sản phẩm",
+      "Tạo phiếu hỗ trợ giả lập"
+    ],
+    "related": [],
+    "kind": "demo-workflow"
+  }
+]

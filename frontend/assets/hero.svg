@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440">
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#0a293d"/><stop offset="1" stop-color="#1a5d65"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#9cf2d3"/><stop offset="1" stop-color="#299d96"/></linearGradient><pattern id="g" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#c1ffe8" stroke-opacity=".08" fill="none"/></pattern></defs>
+<rect x="15" y="22" width="490" height="390" rx="28" fill="url(#a)" stroke="#6ba7a6" stroke-opacity=".55"/>
+<rect x="15" y="22" width="490" height="390" rx="28" fill="url(#g)"/>
+<path d="M61 75h398M61 354h398" stroke="#7ebcb6" stroke-opacity=".35" stroke-dasharray="4 8"/>
+<circle cx="260" cy="218" r="140" stroke="#94dcd0" stroke-opacity=".22" fill="none"/><circle cx="260" cy="218" r="112" stroke="#94dcd0" stroke-opacity=".35" fill="none" stroke-dasharray="5 8"/><circle cx="260" cy="218" r="78" fill="#174957" stroke="#a0e9d4" stroke-width="1.5"/>
+<path d="M260 156 316 185 260 214 204 185Z" fill="#b6fbdc"/><path d="M204 185v52l56 29v-52z" fill="#5cc8b2"/><path d="M316 185v52l-56 29v-52z" fill="#20968d"/>
+<path d="M260 266v30M185 218h-39m189 0h40M260 140v-30" stroke="#a1e7d5" stroke-width="2" stroke-dasharray="4 5"/>
+<g fill="#102f43" stroke="#79d4c2"><rect x="38" y="180" width="117" height="69" rx="11"/><rect x="365" y="180" width="117" height="69" rx="11"/><rect x="201" y="44" width="118" height="69" rx="11"/><rect x="201" y="303" width="118" height="69" rx="11"/></g>
+<g font-family="Arial" fill="#d7f6ee" font-size="13" text-anchor="middle" font-weight="bold"><text x="96" y="209">CLOUD</text><text x="423" y="209">DATA</text><text x="260" y="73">AI SERVICES</text><text x="260" y="332">ENTERPRISE</text></g>
+<g fill="#90dfca"><rect x="61" y="221" width="71" height="6" rx="3"/><rect x="388" y="221" width="71" height="6" rx="3"/><rect x="223" y="86" width="74" height="6" rx="3"/><rect x="223" y="345" width="74" height="6" rx="3"/></g>
+<g fill="#9cf2d3"><circle cx="37" cy="42" r="4"/><circle cx="50" cy="42" r="4" opacity=".6"/><circle cx="63" cy="42" r="4" opacity=".3"/></g>
+<text x="38" y="396" fill="#8fbdbd" font-family="monospace" font-size="10" letter-spacing="1.5">CONNECTED DIGITAL ECOSYSTEM</text>
+<text x="480" y="396" fill="#9cf2d3" font-family="monospace" font-size="10" text-anchor="end">01 / 04</text>
+</svg>

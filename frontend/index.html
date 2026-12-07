@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>__PAGE_TITLE__</title>
+<script type="application/ld+json">__JSON_LD__</script>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/nlweb" data-route><span class="brand-symbol">N</span><span>NEXORA<span class="brand-sub">NLWEB LAB</span></span></a>
+  <span class="header-sep"></span><div class="header-title">FPT IS knowledge explorer<small>Independent enterprise prototype</small></div>
+  <nav aria-label="Điều hướng"><a href="/products" data-route>Sản phẩm</a><a href="/solutions" data-route>Giải pháp</a><a href="/insights" data-route>Case studies</a></nav>
+  <a href="https://fpt-is.com/" class="official" target="_blank" rel="noopener">FPT IS chính thức ↗</a>
+  <button id="techToggle" class="top-btn" aria-pressed="false">⌘ Kỹ thuật</button>
+</header>
+<div class="notice"><span class="status-dot"></span><span>PROOF OF CONCEPT</span><span class="notice-text">Dữ liệu công khai FPT IS · Website demo độc lập, không phải cổng chính thức.</span></div>
+<div class="workspace">
+  <aside class="chat" aria-label="Hội thoại NLWeb">
+    <div class="chat-top"><div class="avatar">✦</div><div class="chat-name"><strong>Enterprise AI</strong><span id="engineStatus">Đang kết nối...</span></div><button id="newChat" class="icon-button" title="Hội thoại mới" aria-label="Hội thoại mới">＋</button></div>
+    <div id="messages" class="messages" role="log" aria-live="polite"></div>
+    <div class="composer">
+      <div id="tokenRow" class="token" hidden><label for="demoToken">Mã truy cập demo</label><input id="demoToken" type="password" autocomplete="off" placeholder="Mã demo, không phải API key"></div>
+      <div class="composer-head"><span>VI / EN</span><span>Ngôn ngữ tự nhiên</span></div>
+      <form id="askForm"><textarea id="question" aria-label="Nhập câu hỏi" rows="2" maxlength="1200" placeholder="Hỏi về một nhu cầu doanh nghiệp..." required></textarea><button id="sendBtn" class="send" aria-label="Gửi câu hỏi">↑</button></form>
+      <p class="safe">AI có thể sai. Kiểm tra nguồn; không nhập dữ liệu cá nhân.</p>
+    </div>
+  </aside>
+  <main class="content" id="main" tabindex="-1" aria-label="Không gian kết quả">
+    <div class="content-top">
+      <div class="crumb"><button id="backBtn" class="icon-button" aria-label="Quay lại">←</button><span id="breadcrumb">Khám phá</span></div>
+      <div class="view-tabs"><button class="tab active" id="viewBtn">Nội dung</button><button class="tab" id="traceBtn">Trace & JSON <span class="tiny-dot"></span></button></div>
+    </div>
+    <div class="content-scroll" id="contentScroll">
+      <section id="view"><div class="loading">Đang tải danh mục FPT IS...</div></section>
+      <section id="trace" hidden></section>
+    </div>
+    <div class="content-foot"><span><i class="status-dot"></i> Structured Web · NLWeb / MCP</span><span id="catalogCount">Catalog</span></div>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript>Cần bật JavaScript để sử dụng NLWeb demo.</noscript>
+</body></html>
