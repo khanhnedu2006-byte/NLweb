@@ -108,6 +108,30 @@ test('enforces input validation, size limits, origin and access token', async ()
   }
 });
 
+test('uses the public HTTPS origin behind the Vercel proxy', async () => {
+  const previous = process.env.VERCEL;
+  const headers = {
+    Host: 'localhost:3000',
+    'X-Forwarded-Host': 'nlweb.example.com',
+    Origin: 'https://nlweb.example.com',
+  };
+  process.env.VERCEL = '1';
+  try {
+    const response = await call('/ask', { query: 'ERP', mode: 'list' }, headers);
+    assert.equal(response.status, 200);
+    const data = await response.json();
+    assert.equal(data.results[0].url, 'https://nlweb.example.com/solutions/erp');
+    const blocked = await call('/ask', { query: 'ERP' }, { ...headers, Origin: 'https://other.example.com' });
+    assert.equal(blocked.status, 403);
+    delete process.env.VERCEL;
+    const local = await call('/ask', { query: 'ERP' }, headers);
+    assert.equal(local.status, 403);
+  } finally {
+    if (previous === undefined) delete process.env.VERCEL;
+    else process.env.VERCEL = previous;
+  }
+});
+
 test('LLM output only uses catalog IDs, and provider failure falls back', async () => {
   const input = { query: 'Tìm ERP', mode: 'generate', history: [], previous_ids: [] };
   const config = { key: 'mock', model: 'mock' };

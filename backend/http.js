@@ -19,14 +19,19 @@ function error(status, detail) {
 }
 
 function publicOrigin(request, url) {
-  const host = request.headers.get('host');
-  if (!host || !/^[a-z0-9.:[\]-]+$/i.test(host)) return url.origin;
-  try {
-    const protocol = process.env.VERCEL === '1' ? 'https:' : url.protocol;
-    return new URL(protocol + '//' + host).origin;
-  } catch {
-    return url.origin;
+  const onVercel = process.env.VERCEL === '1';
+  // Use the edge-provided host on Vercel, where the app may see an internal URL.
+  const forwardedHost = onVercel ? request.headers.get('x-forwarded-host') : null;
+  const protocol = onVercel ? 'https:' : url.protocol;
+  for (const host of [forwardedHost, request.headers.get('host'), url.host]) {
+    if (!host || !/^[a-z0-9.:[\]-]+$/i.test(host)) continue;
+    try {
+      return new URL(protocol + '//' + host).origin;
+    } catch {
+      // Try the next authority when the edge did not supply a valid one.
+    }
   }
+  return url.origin;
 }
 
 function protect(request, origin, access) {
